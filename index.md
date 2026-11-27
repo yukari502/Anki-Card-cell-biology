@@ -1,6 +1,6 @@
 # 细胞生物学卡片索引
 
-共 255 张卡片，按章节列出 Front。
+共 264 张卡片，按章节列出 Front。
 
 ## Ch.01（9 张）
 
@@ -287,7 +287,7 @@
 - Front 4：胞外基质的主要成分类型与功能总结
 - Front 5：论述题：如何认识细胞的社会性？
 
-## Ch.17 Others（18 张）
+## Ch.17 Others（27 张）
 
 - Front 1：基因创新机制
 - Front 2：质膜的不对称性以及不对称性的维持
@@ -307,3 +307,12 @@
 - Front 16：LDL的内吞（受体介导的低密度脂蛋白胞吞作用）
 - Front 17：NO-cGMP 信号通路（一氧化氮-环磷酸鸟苷通路）
 - Front 18：Bcl-2 家族与 IAP 在细胞凋亡中的调控机制
+- Front 19：PI3K-Akt-mTOR 信号通路极简概述
+- Front 20：干细胞微环境（Stem Cell Niche）的定义、本质及调控机制（以 Wnt 与 Notch 为例）
+- Front 21：过敏反应的细胞生物学机制（组胺的调节型胞吐、受体信号级联与血管效应）
+- Front 22：受体酪氨酸激酶（RTK）与 G蛋白偶联受体（GPCR）的结构与功能极简比较
+- Front 23：信号通路的可调节性（Signaling Tunability / Regulation）极简概述
+- Front 24：信号通路的可调节性（Signaling Tunability / Regulation）极简概述
+- Front 25：细胞自噬（经典巨自噬 Macroautophagy）的核心分子过程
+- Front 26：自身免疫调节因子（Autoimmune Regulator, AIRE）
+- Front 27：细胞免疫的过程 与 体液免疫的过程

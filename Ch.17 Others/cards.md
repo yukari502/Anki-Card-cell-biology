@@ -501,26 +501,6 @@ PI3K-Akt-mTOR 信号通路极简概述
 
 
 ### Front
-信号通路的可调节性（Signaling Tunability / Regulation）极简概述
-
-### Back
-1. **反馈回路动态调控（Feedback Dynamics）**：
-   - **正反馈（Positive Feedback）**：下游产物进一步催化放大自身或上游活性，将渐进信号转化为“全或无（All-or-None）”响应，产生双稳态（Bistability）并建立不可逆细胞命运抉择（如细胞周期跨越启动点、终末分化）；
-   - **负反馈（Negative Feedback）**：下游产物抑制上游组件以削减峰值强度；若存在时间延迟（Delayed Negative Feedback），则激发规律的周期性生化振荡（如 NF-\(\kappa\)\text{B} 的核质往复振荡、p53 修复脉冲）。
-2. **靶细胞适应与受体脱敏机制（Adaptation & Desensitization）**：
-   - **受体隐匿（Sequestration）**：受体内吞至早期内体与胞外配体暂时隔离；
-   - **受体下调（Down-regulation）**：受体转入多囊泡体（MVB）并递送至溶酶体彻底水解降解；
-   - **受体共价失活（Inactivation）**：被 GRK 等激酶磷酸化后招募抑制蛋白（如 \(\beta\)\text{-Arrestin}）空间阻断与 G 蛋白的偶联；
-   - **中继分子失活**：负反馈激活 GAP（促进 GTP 水解）或特异性磷酸酶（脱磷酸化）重置分子开关；
-   - **诱导抑制性蛋白合成**：通过基因表达从头合成短寿命阻遏蛋白（如 SOCS 抑制 JAK-STAT、I\(\kappa\)\text{B} 抑制 NF-\(\kappa\)\text{B}）。
-3. **信号时程动力学调控（Duration-dependent Fate）**：
-   - 相同级联反应因活化时程差异可诱导出完全相反的细胞表型（如 PC12 细胞中，EGF 诱导瞬时短暂的 ERK 活化驱动细胞分裂增殖，而 NGF 诱导持久稳定的长效 ERK 活化驱动其终末分化为神经元）。
-4. **空间锚定与防串扰绝缘（Scaffold Regulation）**：
-   - 支架蛋白（Scaffold Proteins）将同一通路的连续激酶物理串联锚定，既确保了信号的局部高效专向传递，又严格防止了平行途径间的非特异性串扰。
-
----
-
-### Front
 细胞自噬（经典巨自噬 Macroautophagy）的核心分子过程
 
 ### Back
