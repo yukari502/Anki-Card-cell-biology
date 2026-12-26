@@ -318,8 +318,6 @@ ATP合酶（又称 \(F_1F_0\text{-ATP}\) 合酶）由亲水性的 **\(F_1\) 头�
 | **产物成分** | \(ATP\)、\(NADPH\)、\(O_2\) | 仅 \(ATP\) |
 | **功能与生理意义** | 提供碳同化所需的能量（\(ATP\)）和还原力（\(NADPH\)） | 补充 \(ATP\)，调节 \(ATP\) 与 \(NADPH\) 的产率比例 |
 
----
-
 ### OriginalMaterial
 <img src="media/Screenshot 2026-06-22 212205.jpg">
 
